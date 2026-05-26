@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Datang</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+      body { background-color: #f0f4f8; } /* Latar belakang yang sama agar serasi */
+      .bg-teal-gradient {
+          background: linear-gradient(135deg, #0f766e, #14b8a6);
+      }
+      .table th { font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.5px; }
+      .table-highlight { background-color: #e0f2fe !important; } /* Warna biru muda untuk nama */
+  </style>
+</head>
+<body>
+  
+  <div class="container py-5" style="max-width: 650px;">
+    
+    <div class="card border-0 shadow-lg rounded-4 overflow-hidden text-center">
+      <div class="bg-teal-gradient text-white p-5">
+        <h1 class="fw-bold mb-2">Selamat Datang!</h1>
+        <p class="text-white-50 mb-0 fs-5">Terima kasih telah bergabung. Mari belajar dan berkembang bersama!</p>
+      </div>
+    
+      <div class="card-body p-4 text-start bg-white">
+        <h3 class="h6 fw-bold text-secondary text-center mb-4 uppercase tracking-wider">Data Nilai Kelompok</h3>
+        
+        <div class="table-responsive rounded-3 border">
+          <table class="table table-bordered align-middle mb-0">
+            <thead>
+              <tr class="table-dark text-center border-dark">
+                <th rowspan="2" class="align-middle bg-dark text-white" style="width: 30%;">Nama</th>
+                <th colspan="3" class="bg-warning text-dark border-bottom-0">Nilai Target</th>
+              </tr>
+              <tr class="table-light text-center text-muted">
+                <th>Kimia</th>
+                <th>Fisika</th>
+                <th>Biologi</th>
+              </tr>
+            </thead>
+            <tbody class="text-center">
+              <tr>
+                <td class="fw-bold text-start ps-3 table-highlight text-dark">Robby</td>
+                <td class="bg-light">76</td>
+                <td class="bg-light">80</td>
+                <td class="bg-light">81</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-start ps-3 table-highlight text-dark">Rendi</td>
+                <td>70</td>
+                <td>70</td>
+                <td>75</td>
+              </tr>
+              <tr>
+                <td class="fw-bold text-start ps-3 table-highlight text-dark">Rifqi</td>
+                <td class="bg-light">96</td>
+                <td class="bg-light">70</td>
+                <td class="bg-light">71</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      
+      <div class="card-footer bg-light py-3 border-0">
+        <a href="index.html" class="btn btn-sm btn-outline-secondary rounded-pill px-3">← Kembali ke Beranda</a>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

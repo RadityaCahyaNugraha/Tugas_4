@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f0f4f8; } /* Latar belakang abu biru muda yang segar */
+        .form-control:focus, .form-select:focus { 
+            border-color: #3b82f6; 
+            box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.15); 
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #1d4ed8, #3b82f6);
+            color: white;
+            border: none;
+        }
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #1e40af, #2563eb);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-5">
+                
+                <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                    <div class="bg-dark text-white p-4 text-center">
+                        <h1 class="h3 fw-bold mb-1">Buat Akun Baru</h1>
+                        <p class="text-white-50 small mb-0">Isi formulir di bawah untuk mendaftar</p>
+                    </div>
+
+                    <div class="card-body p-4 p-md-5 bg-white">
+                        <form action="welcome.html">
+                            
+                            <div class="row g-3 mb-3">
+                                <div class="col-6">
+                                    <label class="form-label small text-primary fw-semibold">Nama Depan</label>
+                                    <input type="text" class="form-control bg-light py-2.5 border-secondary-subtle" placeholder="John" required>
+                                </div>
+                                <div class="col-6">
+                                    <label class="form-label small text-primary fw-semibold">Nama Belakang</label>
+                                    <input type="text" class="form-control bg-light py-2.5 border-secondary-subtle" placeholder="Doe" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label small text-primary fw-semibold d-block">Gender</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" id="Male" name="opsi" checked>
+                                    <label class="form-check-label text-dark" for="Male">Male</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" id="Female" name="opsi">
+                                    <label class="form-check-label text-dark" for="Female">Female</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label small text-primary fw-semibold">Kebangsaan</label>
+                                <select class="form-select bg-light py-2.5 border-secondary-subtle" name="Nationality">
+                                    <option>Indonesia</option>
+                                    <option>English</option>
+                                    <option>German</option>
+                                    <option>Japan</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3">
+                                <label class="form-label small text-primary fw-semibold d-block">Bahasa</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="id" checked>
+                                    <label class="form-check-label text-dark" for="id">Indonesia</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="checkbox" id="en">
+                                    <label class="form-check-label text-dark" for="en">English</label>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="form-label small text-primary fw-semibold">Bio Singkat</label>
+                                <textarea class="form-control bg-light border-secondary-subtle" rows="3" placeholder="Ceritakan sedikit tentang Anda..."></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-gradient w-100 py-2.5 rounded-3 fw-medium shadow-sm">Daftar Sekarang</button>
+                        </form>    
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
